@@ -589,6 +589,7 @@ Run `doric-themes-after-load-theme-hook' after loading a theme."
     erc-direct-msg-face
     erc-fill-wrap-merge-indicator-face
     erc-fool-face
+    erc-notice-face
     eshell-ls-unreadable
     file-name-shadow
     font-latex-sedate-face
@@ -692,6 +693,7 @@ Run `doric-themes-after-load-theme-hook' after loading a theme."
     proced-executable
     proced-interruptible-sleep-status-code
     proced-mem
+    rcirc-server
     shadow
     so-long-mode-line-inactive
     tab-bar-tab-group-inactive
@@ -1080,6 +1082,7 @@ Run `doric-themes-after-load-theme-hook' after loading a theme."
     outline-7
     outline-8
     package-help-section-name
+    rcirc-nick-in-message-full-line
     transient-heading))
 
 (defconst doric-themes-bold-italic-faces
@@ -1252,6 +1255,7 @@ Run `doric-themes-after-load-theme-hook' after loading a theme."
     completions-first-difference
     consult-preview-match
     custom-visibility
+    erc-keep-place-indicator-line
     erc-underline-face
     font-latex-underline-face
     gnus-emphasis-highlight-words
@@ -1267,7 +1271,6 @@ Run `doric-themes-after-load-theme-hook' after loading a theme."
     query-replace-preview-match
     rcirc-my-nick
     rcirc-nick-in-message
-    rcirc-nick-in-message-full-line
     rcirc-track-nick
     show-paren-mismatch
     speedbar-selected-face
@@ -1675,8 +1678,6 @@ default to a generic text that mentions the BACKGROUND-MODE."
 
             '(embark-keybinding ((t :inherit (fixed-pitch bold-italic))))
 
-            `(erc-notice-face ((t :inherit italic :foreground ,fg-accent-primary)))
-
             `(flymake-eol-information-face ((t :inherit italic :height 0.9)))
             `(flymake-error-echo-at-eol ((t :inherit italic :foreground ,fg-red :height 0.9)))
             `(flymake-note-echo-at-eol ((t :inherit italic :foreground ,fg-green :height 0.9)))
@@ -1856,7 +1857,6 @@ default to a generic text that mentions the BACKGROUND-MODE."
             `(pulsar-yellow ((t :background ,bg-yellow)))
 
             '(rcirc-monospace-text ((t :inherit fixed-pitch)))
-            '(rcirc-server ((t :inherit font-lock-comment-face)))
 
             `(reb-match-0 ((t :background ,bg-accent-primary :foreground ,fg-main)))
             `(reb-match-1 ((t :background ,bg-shadow-subtle :foreground ,fg-shadow-subtle)))
