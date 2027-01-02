@@ -1,6 +1,6 @@
 ;;; doric-themes.el --- Highly legible minimalist themes with precise typography -*- lexical-binding:t -*-
 
-;; Copyright (C) 2025-2026  Free Software Foundation, Inc.
+;; Copyright (C) 2025-2027  Free Software Foundation, Inc.
 
 ;; Author: Protesilaos <info@protesilaos.com>
 ;; Maintainer: Protesilaos <info@protesilaos.com>
@@ -246,8 +246,8 @@
     (fg-heading-7 fg-main)
     (fg-heading-8 fg-main)
 
-    (bg-search-current bg-accent-primary)
-    (fg-search-current fg-accent-primary)
+    (bg-search-current bg-alt)
+    (fg-search-current fg-alt)
     (bg-search-lazy bg-inactive)
     (fg-search-lazy fg-inactive)
     (bg-search-static bg-dim)
